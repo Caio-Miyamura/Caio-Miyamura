@@ -6,7 +6,6 @@ My interests lie in applying AI to real-world problems, especially in:
 - Machine Learning & Deep Learning
 - Computer Vision
 - Data Science
-- Embedded Systems
 
 My background in Electrical Engineering connects software, hardware and intelligent algorithms, allowing me to explore solutions that combine data, computation and physical systems.
 
@@ -22,13 +21,14 @@ My background in Electrical Engineering connects software, hardware and intellig
 
 **Data & AI**
 - NumPy | Pandas | Matplotlib
+- TensorFlow |  Scikit-learn | Pytorch
 
 **Engineering**
 - Embedded Systems | Electronics
 
 ## 🎯 Goals
 
-Building a strong foundation in AI and intelligent systems, with the goal of applying machine learning to robotics, autonomous systems and real-world engineering problems.
+Building a strong foundation in AI and intelligent systems, with the goal of applying machine learning to real-world engineering problems.
 
 ## 📫 Connect with me
 
