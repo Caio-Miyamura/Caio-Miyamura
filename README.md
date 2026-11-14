@@ -4,7 +4,6 @@ Electrical Engineering student at UNICAMP focused on Artificial Intelligence, Ma
 
 My interests lie in applying AI to real-world problems, especially in:
 - Machine Learning & Deep Learning
-- Computer Vision
 - Data Science
 
 My background in Electrical Engineering connects software, hardware and intelligent algorithms, allowing me to explore solutions that combine data, computation and physical systems.
@@ -21,7 +20,6 @@ My background in Electrical Engineering connects software, hardware and intellig
 
 **Data & AI**
 - NumPy | Pandas | Matplotlib
-- TensorFlow |  Scikit-learn | Pytorch
 
 **Engineering**
 - Embedded Systems | Electronics
