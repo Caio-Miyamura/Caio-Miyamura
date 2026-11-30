@@ -12,6 +12,7 @@ My background in Electrical Engineering connects software, hardware and intellig
 
 - **Machine Learning for Agricultural Data** — developing predictive models for cacao productivity using environmental and climate data.
 - **Formula Electric Team** — experience with electrical systems, embedded applications and vehicle development.
+- **NATIVA (NASA Space Apps)** — a platform that uses NASA climate data to help farmers compare crop rotation strategies. 
 
 ## 🛠️ Technologies
 
