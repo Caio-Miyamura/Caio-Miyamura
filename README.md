@@ -1,8 +1,9 @@
 <img src="assets/banner.webp" width="100%" alt="Programming desk overlooking the city at sunset">
 
-<img align="right" src="assets/mini-caio.png" width="76" alt="Mini Caio">
-
-## Hi, I'm Caio Miyamura 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hi-dark.svg">
+  <img src="assets/hi-light.svg" width="100%" alt="Hi, I'm Caio Miyamura 👋">
+</picture>
 
 Electrical Engineering student at UNICAMP focused on Artificial Intelligence, Machine Learning and Data Science.
 
@@ -12,8 +13,6 @@ My interests lie in applying AI to real-world problems, especially in:
 - Data Science
 
 My background in Electrical Engineering connects software, hardware and intelligent algorithms, allowing me to explore solutions that combine data, computation and physical systems.
-
-<br clear="right">
 
 ## 🚀 Current Projects & Experiences
 
@@ -43,6 +42,5 @@ Building a strong foundation in AI and intelligent systems, with the goal of app
 
 ## 📫 Connect with me
 
-<a href="https://www.linkedin.com/in/caio-tatsuo-miyamura-74469328a/"><img src="assets/linkedin.svg" width="38" alt="LinkedIn"></a>
-<a href="https://www.instagram.com/caio_miyamura/"><img src="assets/instagram.svg" width="38" alt="Instagram"></a>
-
+<a href="https://www.linkedin.com/in/caio-tatsuo-miyamura-74469328a/"><img src="assets/linkedin.svg" width="130" alt="LinkedIn"></a>
+<a href="https://www.instagram.com/caio_miyamura/"><img src="assets/instagram.svg" width="130" alt="Instagram"></a>
