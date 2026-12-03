@@ -1,18 +1,25 @@
+<img src="assets/banner.webp" width="100%" alt="Programming desk overlooking the city at sunset">
+
+<img align="right" src="assets/mini-caio.png" width="76" alt="Mini Caio">
+
 ## Hi, I'm Caio Miyamura 👋
 
 Electrical Engineering student at UNICAMP focused on Artificial Intelligence, Machine Learning and Data Science.
 
 My interests lie in applying AI to real-world problems, especially in:
+
 - Machine Learning & Deep Learning
 - Data Science
 
 My background in Electrical Engineering connects software, hardware and intelligent algorithms, allowing me to explore solutions that combine data, computation and physical systems.
 
+<br clear="right">
+
 ## 🚀 Current Projects & Experiences
 
 - **Machine Learning for Agricultural Data** — developing predictive models for cacao productivity using environmental and climate data.
 - **Formula Electric Team** — experience with electrical systems, embedded applications and vehicle development.
-- **NATIVA (NASA Space Apps)** — a platform that uses NASA climate data to help farmers compare crop rotation strategies. 
+- **NATIVA (NASA Space Apps)** — a platform that uses NASA climate data to help farmers compare crop rotation strategies.
 
 ## 🛠️ Technologies
 
@@ -29,6 +36,13 @@ My background in Electrical Engineering connects software, hardware and intellig
 
 Building a strong foundation in AI and intelligent systems, with the goal of applying machine learning to real-world engineering problems.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Caio-Miyamura/Caio-Miyamura/output/snake-dark.svg">
+  <img alt="An amber snake eating my GitHub contributions" src="https://raw.githubusercontent.com/Caio-Miyamura/Caio-Miyamura/output/snake.svg">
+</picture>
+
 ## 📫 Connect with me
 
-LinkedIn: www.linkedin.com/in/caio-tatsuo-miyamura-74469328a
+<a href="https://www.linkedin.com/in/caio-tatsuo-miyamura-74469328a/"><img src="assets/linkedin.svg" width="38" alt="LinkedIn"></a>
+<a href="https://www.instagram.com/caio_miyamura/"><img src="assets/instagram.svg" width="38" alt="Instagram"></a>
+
