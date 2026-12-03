@@ -22,7 +22,9 @@ jobs:
           outputs: |
             dist/snake.svg?color_snake=%23b84313&color_dots=%23f7e9df,%23f4cead,%23d99871,%23bb6251,%2384404e
             dist/snake-dark.svg?palette=github-dark&color_snake=%23ff913e&color_dots=%23221a25,%23432433,%23703448,%23a35651,%23d98157
-
+      - name: Ocultar a barra abaixo da cobrinha
+        run: |
+          sed -i 's|</svg>|<style>.u{display:none!important}</style></svg>|' dist/snake.svg dist/snake-dark.svg
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
