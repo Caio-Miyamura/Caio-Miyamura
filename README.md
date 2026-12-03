@@ -1,8 +1,8 @@
 <img src="assets/banner.webp" width="100%" alt="Programming desk overlooking the city at sunset">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hi-dark.svg">
-  <img src="assets/hi-light.svg" width="100%" alt="Hi, I'm Caio Miyamura 👋">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hi-notebook-dark.svg">
+  <img src="./assets/hi-notebook-light.svg" width="100%" alt="Hi, I'm Caio Miyamura 👋">
 </picture>
 
 Electrical Engineering student at UNICAMP focused on Artificial Intelligence, Machine Learning and Data Science.
