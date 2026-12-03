@@ -42,5 +42,5 @@ Building a strong foundation in AI and intelligent systems, with the goal of app
 
 ## 📫 Connect with me
 
-<a href="https://www.linkedin.com/in/caio-tatsuo-miyamura-74469328a/"><img src="assets/linkedin.svg" width="130" alt="LinkedIn"></a>
-<a href="https://www.instagram.com/caio_miyamura/"><img src="assets/instagram.svg" width="130" alt="Instagram"></a>
+[![LinkedIn](https://img.shields.io/badge/in-LinkedIn-0A66C2?style=flat-square&labelColor=084C8D)](https://www.linkedin.com/in/caio-tatsuo-miyamura-74469328a/)
+[![Instagram](https://img.shields.io/badge/Instagram-C13584?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/caio_miyamura/)
