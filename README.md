@@ -54,10 +54,16 @@ Building a strong foundation in AI and intelligent systems, with the goal of app
          src="https://raw.githubusercontent.com/Caio-Miyamura/Caio-Miyamura/output/snake.svg">
   </picture>
   <br>
+<picture>
+  <source media="(min-width: 768px)" srcset="https://github-stats-extended.vercel.app/api?username=Caio-Miyamura&amp;show_icons=true&amp;bg_color=17151C&amp;title_color=FFAA72&amp;icon_color=E88C59&amp;text_color=E6EDF3&amp;border_color=583244&amp;card_width=495&amp;line_height=25">
   <img width="400" align="middle" alt="Caio's GitHub Stats"
        src="https://github-stats-extended.vercel.app/api?username=Caio-Miyamura&amp;show_icons=true&amp;bg_color=17151C&amp;title_color=FFAA72&amp;icon_color=E88C59&amp;text_color=E6EDF3&amp;border_color=583244">
+</picture>
+  <picture>
+  <source media="(min-width: 768px)" srcset="https://streak-stats.demolab.com/?user=Caio-Miyamura&amp;background=17151C&amp;border=583244&amp;stroke=583244&amp;ring=FFAA72&amp;fire=FF914D&amp;currStreakNum=E6EDF3&amp;sideNums=E6EDF3&amp;currStreakLabel=FFAA72&amp;sideLabels=E6EDF3&amp;dates=B9AFBA&amp;card_width=495&amp;card_height=195">
   <img width="400" align="middle" alt="GitHub Streak"
        src="https://streak-stats.demolab.com/?user=Caio-Miyamura&amp;background=17151C&amp;border=583244&amp;stroke=583244&amp;ring=FFAA72&amp;fire=FF914D&amp;currStreakNum=E6EDF3&amp;sideNums=E6EDF3&amp;currStreakLabel=FFAA72&amp;sideLabels=E6EDF3&amp;dates=B9AFBA">
+</picture>
 
 ## 📡 Connect with me
 
