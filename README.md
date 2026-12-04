@@ -22,11 +22,23 @@ My background in Electrical Engineering connects software, hardware and intellig
 
 ## 🛠️ Technologies
 
-<img align="right" width="54%" src="./assets/rover-codigo.gif" alt="Rover blinking beside its Python code being typed">
+<picture>
+  <source media="(min-width: 768px)" srcset="./assets/rover-codigo.gif">
+  <img align="right" src="./assets/transparente.png" alt="">
+</picture>
 
 - **Programming**: Python | C | SQL
 - **Data & AI**: NumPy | Pandas | Matplotlib
 - **Engineering**: Embedded Systems | Electronics
+
+<br clear="right">
+
+<p align="center">
+  <picture>
+    <source media="(min-width: 768px)" srcset="./assets/transparente.png">
+    <img src="./assets/rover-codigo-mobile.gif" alt="Animated rover and its Python code">
+  </picture>
+</p>
 
 ## ⚙️ Goals
 
@@ -42,11 +54,10 @@ Building a strong foundation in AI and intelligent systems, with the goal of app
          src="https://raw.githubusercontent.com/Caio-Miyamura/Caio-Miyamura/output/snake.svg">
   </picture>
   <br>
-  <img width="48%" align="middle" alt="Caio's GitHub Stats"
+  <img width="400" align="middle" alt="Caio's GitHub Stats"
        src="https://github-stats-extended.vercel.app/api?username=Caio-Miyamura&amp;show_icons=true&amp;bg_color=17151C&amp;title_color=FFAA72&amp;icon_color=E88C59&amp;text_color=E6EDF3&amp;border_color=583244">
-  <img width="51%" align="middle" alt="GitHub Streak"
+  <img width="400" align="middle" alt="GitHub Streak"
        src="https://streak-stats.demolab.com/?user=Caio-Miyamura&amp;background=17151C&amp;border=583244&amp;stroke=583244&amp;ring=FFAA72&amp;fire=FF914D&amp;currStreakNum=E6EDF3&amp;sideNums=E6EDF3&amp;currStreakLabel=FFAA72&amp;sideLabels=E6EDF3&amp;dates=B9AFBA">
-</p>
 
 ## 📡 Connect with me
 
