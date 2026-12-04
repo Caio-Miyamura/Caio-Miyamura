@@ -22,23 +22,23 @@ My background in Electrical Engineering connects software, hardware and intellig
 
 ## 🛠️ Technologies
 
+<ul>
+  <li>
+    <picture>
+      <source media="(min-width: 768px)" srcset="./assets/rover-anime.png 8x">
+      <img align="right" src="./assets/transparente.png" alt="">
+    </picture>
+    <strong>Programming:</strong> Python | C | SQL
+  </li>
+  <li><strong>Data &amp; AI:</strong> NumPy | Pandas | Matplotlib</li>
+  <li><strong>Engineering:</strong> Embedded Systems | Electronics</li>
+</ul>
+
 <picture>
-  <source media="(min-width: 768px)" srcset="./assets/rover-codigo.gif">
-  <img align="right" src="./assets/transparente.png" alt="">
+  <source media="(min-width: 768px)" srcset="./assets/transparente.png">
+  <source srcset="./assets/rover-anime.png 5x">
+  <img src="./assets/rover-anime.png" alt="Rover com seu código Python na TV">
 </picture>
-
-- **Programming**: Python | C | SQL
-- **Data & AI**: NumPy | Pandas | Matplotlib
-- **Engineering**: Embedded Systems | Electronics
-
-<br clear="right">
-
-<p align="center">
-  <picture>
-    <source media="(min-width: 768px)" srcset="./assets/transparente.png">
-    <img src="./assets/rover-codigo-mobile.gif" alt="Animated rover and its Python code">
-  </picture>
-</p>
 
 ## ⚙️ Goals
 
