@@ -5,7 +5,9 @@
   <img src="./assets/hi-notebook-light.svg" width="100%" alt="Hi, I'm Caio Miyamura 👋">
 </picture>
 
-Electrical Engineering student at UNICAMP focused on Artificial Intelligence, Machine Learning and Data Science. My interests lie in applying AI to real-world problems, especially in:
+Electrical Engineering student at UNICAMP focused on Artificial Intelligence, Machine Learning and Data Science. 
+
+My interests lie in applying AI to real-world problems, especially in:
 
 - Machine Learning & Deep Learning
 - Data Science
@@ -14,28 +16,37 @@ My background in Electrical Engineering connects software, hardware and intellig
 
 ## 🚀 Current Projects & Experiences
 
-- **Machine Learning for Agricultural Data** — developing predictive models for cacao productivity using environmental and climate data.
-- **Formula Electric Team** — experience with electrical systems, embedded applications and vehicle development.
-- **NATIVA (NASA Space Apps)** — a platform that uses NASA climate data to help farmers compare crop rotation strategies.
+- **Machine Learning for Agricultural Data**: developing predictive models for cacao productivity.
+- **Formula Electric Team**: experience with electrical systems, embedded applications and vehicle development.
+- **NATIVA (NASA Space Apps)**: a platform that uses NASA climate data to help farmers compare crop rotation strategies.
 
 ## 🛠️ Technologies
 
-**Programming**: Python | C | SQL
+- **Programming**: Python | C | SQL
+- **Data & AI**: NumPy | Pandas | Matplotlib
+- **Engineering**: Embedded Systems | Electronics
 
-**Data & AI**: NumPy | Pandas | Matplotlib
-
-**Engineering**: Embedded Systems | Electronics
-
-## 🎯 Goals
+## ⚙️ Goals
 
 Building a strong foundation in AI and intelligent systems, with the goal of applying machine learning to real-world engineering problems.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Caio-Miyamura/Caio-Miyamura/output/snake-dark.svg">
-  <img alt="An amber snake eating my GitHub contributions" src="https://raw.githubusercontent.com/Caio-Miyamura/Caio-Miyamura/output/snake.svg">
-</picture>
+## ⚡ GitHub Activity
 
-## 📫 Connect with me
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+            srcset="https://raw.githubusercontent.com/Caio-Miyamura/Caio-Miyamura/output/snake-dark.svg">
+    <img width="98%" alt="An amber snake moving across my GitHub contribution calendar"
+         src="https://raw.githubusercontent.com/Caio-Miyamura/Caio-Miyamura/output/snake.svg">
+  </picture>
+  <br>
+  <img width="48%" align="middle" alt="Caio's GitHub Stats"
+       src="https://github-stats-extended.vercel.app/api?username=Caio-Miyamura&amp;show_icons=true&amp;bg_color=17151C&amp;title_color=FFAA72&amp;icon_color=E88C59&amp;text_color=E6EDF3&amp;border_color=583244">
+  <img width="51%" align="middle" alt="GitHub Streak"
+       src="https://streak-stats.demolab.com/?user=Caio-Miyamura&amp;background=17151C&amp;border=583244&amp;stroke=583244&amp;ring=FFAA72&amp;fire=FF914D&amp;currStreakNum=E6EDF3&amp;sideNums=E6EDF3&amp;currStreakLabel=FFAA72&amp;sideLabels=E6EDF3&amp;dates=B9AFBA">
+</p>
+
+## 📡 Connect with me
 
 [![LinkedIn](https://img.shields.io/badge/in-LinkedIn-0A66C2?style=flat-square&labelColor=084C8D)](https://www.linkedin.com/in/caio-tatsuo-miyamura-74469328a/)
 [![Instagram](https://img.shields.io/badge/Instagram-C13584?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/caio_miyamura/)
