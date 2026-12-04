@@ -14,23 +14,35 @@ My interests lie in applying AI to real-world problems, especially in:
 
 My background in Electrical Engineering connects software, hardware and intelligent algorithms, allowing me to explore solutions that combine data, computation and physical systems.
 
-## 🚀 Projects & Experiences
+### 🚀 Projects & Experiences
+
+<img src="./assets/linha-entardecer.svg" width="100%" height="2" alt="">
 
 - **Machine Learning for Agricultural Data**: developing predictive models for cacao productivity.
 - **Formula Electric Team**: experience with electrical systems, embedded applications and vehicle development.
 - **NATIVA (NASA Space Apps)**: a platform that uses NASA climate data to help farmers compare crop rotation strategies.
 
-## 🛠️ Technologies
+### 🛠️ Technologies
+
+<img src="./assets/linha-entardecer.svg" width="100%" height="2" alt="">
+
+<img align="right" width="46%" src="./assets/rover-codigo.gif" alt="Animated rover beside its Python code">
 
 - **Programming**: Python | C | SQL
 - **Data & AI**: NumPy | Pandas | Matplotlib
 - **Engineering**: Embedded Systems | Electronics
 
-## ⚙️ Goals
+<br clear="right">
+
+### ⚙️ Goals
+
+<img src="./assets/linha-entardecer.svg" width="100%" height="2" alt="">
 
 Building a strong foundation in AI and intelligent systems, with the goal of applying machine learning to real-world engineering problems.
 
-## ⚡ GitHub Activity
+### ⚡ GitHub Activity
+
+<img src="./assets/linha-entardecer.svg" width="100%" height="2" alt="">
 
 <p align="center">
   <picture>
@@ -40,13 +52,21 @@ Building a strong foundation in AI and intelligent systems, with the goal of app
          src="https://raw.githubusercontent.com/Caio-Miyamura/Caio-Miyamura/output/snake.svg">
   </picture>
   <br>
+  <img src="./assets/linha-entardecer.svg" width="100%" height="2" alt="">
+  <br>
   <img width="48%" align="middle" alt="Caio's GitHub Stats"
        src="https://github-stats-extended.vercel.app/api?username=Caio-Miyamura&amp;show_icons=true&amp;bg_color=17151C&amp;title_color=FFAA72&amp;icon_color=E88C59&amp;text_color=E6EDF3&amp;border_color=583244">
   <img width="51%" align="middle" alt="GitHub Streak"
        src="https://streak-stats.demolab.com/?user=Caio-Miyamura&amp;background=17151C&amp;border=583244&amp;stroke=583244&amp;ring=FFAA72&amp;fire=FF914D&amp;currStreakNum=E6EDF3&amp;sideNums=E6EDF3&amp;currStreakLabel=FFAA72&amp;sideLabels=E6EDF3&amp;dates=B9AFBA">
 </p>
 
-## 📡 Connect with me
+<img src="./assets/linha-entardecer.svg" width="100%" height="2" alt="">
+
+### 📡 Connect with me
+
+<img src="./assets/linha-entardecer.svg" width="100%" height="2" alt="">
 
 [![LinkedIn](https://img.shields.io/badge/in-LinkedIn-0A66C2?style=flat-square&labelColor=084C8D)](https://www.linkedin.com/in/caio-tatsuo-miyamura-74469328a/)
 [![Instagram](https://img.shields.io/badge/Instagram-C13584?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/caio_miyamura/)
+
+<img src="./assets/linha-entardecer.svg" width="100%" height="2" alt="">
