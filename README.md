@@ -5,9 +5,7 @@
   <img src="./assets/hi-notebook-light.svg" width="100%" alt="Hi, I'm Caio Miyamura 👋">
 </picture>
 
-Electrical Engineering student at UNICAMP focused on Artificial Intelligence, Machine Learning and Data Science.
-
-My interests lie in applying AI to real-world problems, especially in:
+Electrical Engineering student at UNICAMP focused on Artificial Intelligence, Machine Learning and Data Science. My interests lie in applying AI to real-world problems, especially in:
 
 - Machine Learning & Deep Learning
 - Data Science
