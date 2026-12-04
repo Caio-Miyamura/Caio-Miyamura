@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hi-notebook-dark.svg">
-  <img src="./assets/hi-notebook-light.svg" width="100%" alt="Hi, I'm Caio Miyamura 👋">
+  <img src="./assets/hi-notebook-light.svg" width="100%" alt="Hi, I'm Caio Miyamura 👋🏻">
 </picture>
 
 Electrical Engineering student at UNICAMP focused on Artificial Intelligence, Machine Learning and Data Science. 
