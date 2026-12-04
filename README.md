@@ -22,14 +22,11 @@ My background in Electrical Engineering connects software, hardware and intellig
 
 ## 🛠️ Technologies
 
-**Programming**
-- Python | C | SQL
+**Programming**: Python | C | SQL
 
-**Data & AI**
-- NumPy | Pandas | Matplotlib
+**Data & AI**: NumPy | Pandas | Matplotlib
 
-**Engineering**
-- Embedded Systems | Electronics
+**Engineering**: Embedded Systems | Electronics
 
 ## 🎯 Goals
 
