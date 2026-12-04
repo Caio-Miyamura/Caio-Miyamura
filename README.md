@@ -14,7 +14,7 @@ My interests lie in applying AI to real-world problems, especially in:
 
 My background in Electrical Engineering connects software, hardware and intelligent algorithms, allowing me to explore solutions that combine data, computation and physical systems.
 
-## 🚀 Current Projects & Experiences
+## 🚀 Projects & Experiences
 
 - **Machine Learning for Agricultural Data**: developing predictive models for cacao productivity.
 - **Formula Electric Team**: experience with electrical systems, embedded applications and vehicle development.
