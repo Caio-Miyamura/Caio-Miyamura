@@ -40,10 +40,29 @@ My background in Electrical Engineering connects software, hardware and intellig
   <img src="./assets/rover-anime.png" alt="Rover com seu código Python na TV">
 </picture>
 
-## ⚙️ Goals
+## ⚙️ Portfolio & Repositories
 
-Building a strong foundation in AI and intelligent systems, with the goal of applying machine learning to real-world engineering problems.
-
+- **Academic Background:** University coursework and engineering projects.
+```
+📁 UNICAMP
+```
+- **Computer Science Foundations:** Core concepts, exercises and implementations.
+```
+📁 Data Structures & Algorithms
+📁 Object-Oriented Programming
+📁 Databases
+📁 Software Engineering
+📁 Computer Systems
+```
+- **Applied Projects:** Real-world solutions in software, data and AI.
+```
+📁 Machine Learning & Deep Learning
+📁 Backend Development
+📁 Full Stack Development
+📁 Data Engineering
+📁 Generative AI & LLMs
+📁 Cloud & DevOps
+```
 ## ⚡ GitHub Activity
 
 <p align="center">
