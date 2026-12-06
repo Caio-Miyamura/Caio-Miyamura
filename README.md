@@ -59,7 +59,6 @@ My background in Electrical Engineering connects software, hardware and intellig
 - **Applied Projects:** Real-world solutions in software, data and AI.
 ```
 📁 Machine Learning & Deep Learning
-📁 Backend Development
 📁 Full Stack Development
 📁 Data Engineering
 📁 Generative AI & LLMs
