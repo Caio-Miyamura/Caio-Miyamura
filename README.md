@@ -52,7 +52,6 @@ My background in Electrical Engineering connects software, hardware and intellig
 📁 Object-Oriented Programming
 📁 Databases
 📁 Software Engineering
-📁 Software Engineering
 📁 Operating Systems
 📁 Computer Networks
 📁 Distributed Systems
