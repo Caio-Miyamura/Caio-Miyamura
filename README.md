@@ -33,7 +33,8 @@ I am interested in developing solutions that combine software, hardware and inte
     </picture>
     <strong>Programming:</strong> Python | C | SQL
   </li>
-  <li><strong>Data &amp; AI:</strong> NumPy | Pandas | Matplotlib</li>
+  <li><strong>Data &amp; AI:</strong> NumPy | Pandas | Matplotlib | Scikit-learn | TensorFlow</li>
+  <li><strong>Software Development:</strong> VS Code</li>
   <li><strong>Engineering:</strong> Embedded Systems | Electronics</li>
 </ul>
 
