@@ -5,14 +5,17 @@
   <img src="./assets/hi-notebook-light.svg" width="100%" alt="Hi, I'm Caio Miyamura 👋🏻">
 </picture>
 
-Electrical Engineering student at UNICAMP focused on Artificial Intelligence, Machine Learning and Data Science. 
+Electrical Engineering student at UNICAMP interested in the intersection of electrical engineering and computing, with a focus on Software Engineering, Artificial Intelligence and Intelligent Systems.
 
-My interests lie in applying AI to real-world problems, especially in:
+My main areas of interest include:
 
 - Machine Learning & Deep Learning
-- Data Science
+- Data Science & Computer Vision
+- Software Engineering
+- Embedded Systems
+- Control & Automation
 
-My background in Electrical Engineering connects software, hardware and intelligent algorithms, allowing me to explore solutions that combine data, computation and physical systems.
+I am interested in developing solutions that combine software, hardware and intelligent algorithms to solve real-world problems.
 
 ## 🔩 Projects & Experiences
 
