@@ -19,9 +19,7 @@ I am interested in developing solutions that combine software, hardware and inte
 
 ## 🔩 Projects & Experiences
 
-- **Machine Learning for Agricultural Data**: developing predictive models for cacao productivity.
-- **Formula Electric Team**: experience with electrical systems, embedded applications and vehicle development.
-- **NATIVA (NASA Space Apps)**: a platform that uses NASA climate data to help farmers compare crop rotation strategies.
+🚧 In Progress 🚧 
 
 ## 🛠️ Technologies
 
