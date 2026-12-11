@@ -9,11 +9,10 @@ Electrical Engineering student at UNICAMP interested in the intersection of elec
 
 My main areas of interest include:
 
-- Machine Learning & Deep Learning
-- Data Science & Computer Vision
+- Artificial Intelligence & Data Science
+- Computer Vision & Intelligent Systems
 - Software Engineering
-- Embedded Systems
-- Control & Automation
+- Embedded Systems & Automation
 
 I am interested in developing solutions that combine software, hardware and intelligent algorithms to solve real-world problems.
 
