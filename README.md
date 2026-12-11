@@ -18,11 +18,12 @@ I am interested in building intelligent machines that connect software, hardware
 
 ## 🔩 Projects & Experiences
 
-- **Personal Projects:**
+Personal Projects:
 
-- **Hackathons & Challenges:**
+Hackathons & Challenges:
 
-- **Academic Projects & Research:**
+Academic Projects & Research:
+
 
 ## 🛠️ Technologies
 
