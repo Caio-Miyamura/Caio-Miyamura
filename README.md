@@ -67,13 +67,12 @@ I am interested in building intelligent machines that connect software, hardware
 📁 Computer Networks
 📁 Distributed Systems
 ```
-- **Applied Projects:** Real-world solutions in software, data and AI.
+- **Applied Projects:** Real-world solutions in software and hardware.
 ```
-📁 Machine Learning & Deep Learning
-📁 Full Stack Development
-📁 Data Engineering
-📁 Generative AI & LLMs
-📁 Cloud & DevOps
+📁 Artificial Intelligence & Machine Learning
+📁 Computer Vision & Robotics
+📁 Embedded Systems & Electronics
+📁 Software & Cloud Engineering
 ```
 ## ⚡ GitHub Activity
 
