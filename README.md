@@ -11,7 +11,6 @@ My main areas of interest include:
 
 - Artificial Intelligence & Data Science
 - Computer Vision & Intelligent Systems
-- Software Engineering
 - Embedded Systems & Automation
 
 I am interested in developing solutions that combine software, hardware and intelligent algorithms to solve real-world problems.
