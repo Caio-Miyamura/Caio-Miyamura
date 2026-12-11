@@ -25,7 +25,9 @@ I am interested in building intelligent machines that connect software, hardware
 - NASA Space Apps Challenge 2026 — NATIVA
 
 #### Academic Projects & Research:
-- Predictive Machine Learning Model for Agriculture in undergraduate research
+
+- Predictive Machine Learning Model for Agriculture (Undergraduate Research)
+- ROM, ALU and 4-Bit Adder Digital Circuit Design using Logisim
 
 
 ## 🛠️ Technologies
