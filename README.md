@@ -22,7 +22,7 @@ I am interested in building intelligent machines that connect software, hardware
 - 🚧
 
 #### 🏆 Hackathons & Challenges:
-- NASA Space Apps Challenge — NATIVA
+- NASA Space Apps Challenge 2026 — NATIVA
 
 #### 🔬 Academic Projects & Research:
 - ROM, ALU and 4-Bit Adder Circuits using logic design
