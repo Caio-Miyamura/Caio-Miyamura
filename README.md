@@ -21,10 +21,10 @@ I am interested in building intelligent machines that connect software, hardware
 #### Personal Projects: 
 - 🚧
 
-#### 🏆 Hackathons & Challenges:
+#### Hackathons & Challenges:
 - NASA Space Apps Challenge 2026 — NATIVA
 
-#### 🔬 Academic Projects & Research:
+#### Academic Projects & Research:
 - ROM, ALU and 4-Bit Adder Circuits using logic design
 - Assembly Programming with stacks and recursion
 - Predictive Machine Learning Model for Agriculture in undergraduate research
