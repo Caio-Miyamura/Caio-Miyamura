@@ -70,9 +70,9 @@ I am interested in building intelligent machines that connect software, hardware
 - **Applied Projects:** Real-world solutions in software and hardware.
 ```
 📁 Artificial Intelligence & Machine Learning
-📁 Computer Vision & Robotics
-📁 Embedded Systems & Electronics
-📁 Software & Cloud Engineering
+📁 Computer Vision & Perception
+📁 Embedded Systems & IoT
+📁 Robotics & Autonomous Systems
 ```
 ## ⚡ GitHub Activity
 
