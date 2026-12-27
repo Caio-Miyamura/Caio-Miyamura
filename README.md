@@ -1,4 +1,4 @@
-<img src="assets/banner.webp" width="100%" alt="Programming desk overlooking the city at sunset">
+<img src="assets/laboratorio-cibernetico-entardecer.png.png" width="100%" alt="Programming desk overlooking the city at sunset">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hi-notebook-dark.svg">
