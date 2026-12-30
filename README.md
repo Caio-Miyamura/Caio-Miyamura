@@ -16,6 +16,15 @@ My main areas of interest include:
 
 I am interested in building intelligent machines that connect software, hardware and AI algorithms to interact with and solve real-world problems.
 
+## 🏛️ Education & Certifications
+
+#### Education: 
+- Bachelor's Degree in Electrical Engineering — Universidade Estadual de Campinas (UNICAMP)
+#### Certifications:
+- Machine Learning Specialization — DeepLearning.AI
+- Deep Learning Specialization — DeepLearning.AI
+- Full Stack Software Developer — IBM
+
 ## 🔩 Projects & Experiences
 
 #### Personal Projects: 
